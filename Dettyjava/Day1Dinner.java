@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class BackToSender{
+public class Day1Dinner{
 public static void main(String[]args){
 
 Scanner input=new Scanner(System.in);
